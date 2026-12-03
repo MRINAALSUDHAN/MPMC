@@ -221,7 +221,8 @@ GND  ---| GND                |
 ---
 
 ## Expected Output
-<img width="912" height="749" alt="image" src="https://github.com/user-attachments/assets/2e1d9ff0-b0c2-4b9e-ad92-4ba430cd2bd4" />
+<img width="1312" height="1199" alt="WhatsApp Image 2026-12-02 at 10 53 22 AM" src="https://github.com/user-attachments/assets/94ca94b9-4e70-4a1c-be5c-30402264ce15" />
+
 
 
 ### Low Water Level
